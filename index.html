@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário, Yanne!!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <canvas id="confetti-canvas"></canvas>
+
+    <section id="hero">
+
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+        <div class="bubble b4"></div>
+        <div class="bubble b5"></div>
+
+        <div class="hero-content">
+        
+        <h1 class="hero-title">
+            Feliz Aniversário,<br />
+            <span class="hero-name emoji-burst">Yanne</span>
+        </h1>
+
+        <a href="#memorias" class="btn-primary scroll-link">
+            ✧ Clique aqui ✧
+        </a>
+        </div>
+
+        <div class="scroll-arrow" aria-hidden="true">
+        <span></span><span></span><span></span>
+        </div>
+    </section>
+
+    <section id="memorias">
+        <div class="section-header reveal">
+        <span class="section-tag">Nossos momentos</span>
+        <h2>Uma história em fotos 📷</h2>
+        <p>Cada foto guarda um pedacinho do nosso coração.</p>
+        </div>
+
+        <!-- 
+        📌 COMO TROCAR AS FOTOS:
+            Substitua o atributo src de cada <img> pelo caminho da sua foto.
+            Exemplo: src="fotos/yanne01.jpg"
+            Você também pode usar URLs de imagens online.
+        -->
+        <div class="timeline">
+
+        <!-- Memória 1 -->
+        <div class="memory-card reveal left">
+            <div class="memory-photo">
+                <img src="img/IMG_20160930_163328871.jpg" alt="Memória 1" />
+            </div>
+            <div class="memory-text fundo">
+                <!-- ✏️  EDITE a data e a legenda -->
+                <span class="memory-date">2016</span>
+                <p class="memory-caption">A gente pequenininha ai kk.</p>
+            </div>
+        </div>
+
+        <!-- Memória 2 -->
+        <div class="memory-card reveal right">
+            <div class="memory-photo">
+            <img src="img/IMG_20180722_092404072.jpg" alt="Memória 2" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2018</span>
+            <p class="memory-caption">Acho q era aula de natação</p>
+            </div>
+        </div>
+
+        <!-- Memória 3 -->
+        <div class="memory-card reveal left">
+            <div class="memory-photo">
+            <img src="img/IMG_20200323_111325480.jpg" alt="Memória 3" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2020</span>
+            <p class="memory-caption">Uma piscininha pra variar né</p>
+            </div>
+        </div>
+
+        <!-- Memória 4 -->
+        <div class="memory-card reveal right">
+            <div class="memory-photo">
+            <img src="img/IMG_20180709_174514059_HDR.jpg" alt="Memória 4" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2018</span>
+            <p class="memory-caption">Noix pequena de novooo</p>
+            </div>
+        </div>
+        <div class="memory-card reveal left">
+            <div class="memory-photo">
+            <img src="img/20250718_184753.jpg" alt="Memória 4" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2025</span>
+            <p class="memory-caption">Vou nem comentar...</p>
+            </div>
+        </div>
+        <div class="memory-card reveal right">
+            <div class="memory-photo">
+            <img src="img/20240921_233554.jpg" alt="Memória 5" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2024</span>
+            <p class="memory-caption">Alguém claramente linda aqui ne</p>
+            </div>
+        </div>
+        <div class="memory-card reveal left">
+            <div class="memory-photo">
+            <img src="img/IMG_20210126_212534275.jpg" alt="Memória 4" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2021</span>
+            <p class="memory-caption">realmente...vem desde a infancia</p>
+            </div>
+        </div>
+        <div class="memory-card reveal right">
+            <div class="memory-photo">
+            <img src="img/IMG_20250228_215121_121.jpg" alt="Memória 5" />
+            </div>
+            <div class="memory-text fundo">
+            <span class="memory-date">2025</span>
+            <p class="memory-caption">Feliz Aniversárioooooooo</p>
+            </div>
+        </div>
+        </div><!-- /timeline -->
+    </section>
+
+    <!-- ============================================================
+       SEÇÃO 3 — CARTA (com envelope interativo)
+  ============================================================ -->
+    <section id="carta">
+
+        <div class="section-header reveal">
+        <span class="section-tag">Com carinho</span>
+        <h2>Uma carta para você 💌</h2>
+        <p>Clique no envelope para abrir sua surpresa.</p>
+        </div>
+
+        <!-- ENVELOPE -->
+        <div class="envelope-cena reveal" id="envelope-cena">
+
+        <!-- ── Envelope (clicável) ── -->
+        <div class="envelope" id="envelope" onclick="abrirEnvelope()" role="button" tabindex="0"
+            aria-label="Clique para abrir a carta" title="Clique para abrir!">
+
+            <!-- Aba de baixo (fundo do envelope) -->
+            <div class="env-base"></div>
+
+            <!-- Laterais dobradas (triângulos) -->
+            <div class="env-lado-esq"></div>
+            <div class="env-lado-dir"></div>
+
+            <!-- Aba de baixo (triângulo) -->
+            <div class="env-aba-baixo"></div>
+
+            <!-- Aba de cima (abre com animação) -->
+            <div class="env-aba-cima" id="env-aba-cima">
+            <!-- Coração no centro da aba -->
+            <div class="env-coracao" id="env-coracao">💜</div>
+            </div>
+
+            <!-- Hint "toque aqui" -->
+            <p class="env-hint" id="env-hint">toque para abrir ✨</p>
+        </div>
+
+        </div><!-- /envelope-cena -->
+
+        <!-- ── Carta (aparece após abrir o envelope) ── -->
+        <div class="carta-wrapper" id="carta-wrapper" aria-hidden="true">
+
+            <div class="carta-decoracao" aria-hidden="true">
+                <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+            </div>
+
+            <div class="carta-body">
+                <p class="carta-saudacao">Para a minha irmã Yanne,</p>
+
+                <!-- ✏️  EDITE o texto da carta abaixo -->
+                <p>
+                Tinha um monte de txt aqui kk mas n dava pra deixar o gpt escrever td neeeeee
+                </p>
+                <p>
+                De forma resumida pq eu n gosto de escrever, então valorize meu esforço ta
+                </p>
+                <p>
+                Tipo assim , noix briga, mas noix se ama né, noix n é grudada o tempo td pq ai tbm neee forçar a barra, mas a gente é boa irmã
+                </p>
+                <p>
+                Enfim, espero q vc seja feliz nessa nova idade, que ano que vem vc passe no IF e seja mt felizzzz
+                </p>
+                <p>
+                Mas tbm ne, se n for feliz tendo eu como irmã ai n tem como mesmoooo pq eu sou simplismenti incrível!
+                </p>
+
+                <!-- ✏️  EDITE a assinatura -->
+                <p class="carta-assinatura">Com todo o amor do mundo,<br /><strong>Sua irmã mais velha 💜</strong></p>
+            </div>
+
+            <div class="carta-rodape-deco" aria-hidden="true">🌸 💜 🌸</div>
+        </div>
+
+    </section>
+
+    <!-- ============================================================
+        SEÇÃO 4 — PLAYLIST
+    ============================================================ -->
+    <section id="playlist">
+
+    <div class="section-header reveal">
+        <span class="section-tag">Para ouvir sorrindo</span>
+        <h2>Playlist especial 🎵</h2>
+        <p>Músicas que me fazem lembrar de você.</p>
+    </div>
+    
+    <div class="playlist-container reveal">
+<!-- Mini Player -->
+    <div class="mini-player" id="mini-player">
+        <img class="mp-cover" id="mp-cover" src="" alt="" />
+        <div class="mp-info">
+        <span class="mp-title" id="mp-title">—</span>
+        <span class="mp-artist" id="mp-artist">—</span>
+        </div>
+        <audio id="mp-audio" preload="none"></audio>
+        <button class="mp-btn" id="mp-btn" onclick="togglePlay()">▶</button>
+    </div>
+        <!-- Lista de músicas -->
+        <ul class="song-list">
+
+        <!-- ✏️ Para cada música:
+            - data-preview = URL do preview (30s) que o buscador aqui no chat gera
+            - data-cover   = URL da capa     que o buscador aqui no chat gera
+            - Se não tiver preview, deixe data-preview="" -->
+
+        <li class="song-item"
+            data-preview="URL_PREVIEW_30S"
+            data-cover="URL_DA_CAPA"
+            onclick="tocarMusica(this)">
+            <span class="song-num">01</span>
+            <img class="song-cover" src="URL_DA_CAPA" alt="" />
+            <div class="song-info">
+            <span class="song-title">Nome da Música</span>
+            <span class="song-artist">Artista</span>
+            </div>
+            <span class="song-note" aria-hidden="true">💜</span>
+        </li>
+
+        <li class="song-item"
+            data-preview="URL_PREVIEW_30S"
+            data-cover="URL_DA_CAPA"
+            onclick="tocarMusica(this)">
+            <span class="song-num">02</span>
+            <img class="song-cover" src="URL_DA_CAPA" alt="" />
+            <div class="song-info">
+            <span class="song-title">Nome da Música</span>
+            <span class="song-artist">Artista</span>
+            </div>
+            <span class="song-note" aria-hidden="true">🌸</span>
+        </li>
+
+        <li class="song-item"
+            data-preview="URL_PREVIEW_30S"
+            data-cover="URL_DA_CAPA"
+            onclick="tocarMusica(this)">
+            <span class="song-num">03</span>
+            <img class="song-cover" src="URL_DA_CAPA" alt="" />
+            <div class="song-info">
+            <span class="song-title">Nome da Música</span>
+            <span class="song-artist">Artista</span>
+            </div>
+            <span class="song-note" aria-hidden="true">⭐</span>
+        </li>
+
+        <li class="song-item"
+            data-preview="URL_PREVIEW_30S"
+            data-cover="URL_DA_CAPA"
+            onclick="tocarMusica(this)">
+            <span class="song-num">04</span>
+            <img class="song-cover" src="URL_DA_CAPA" alt="" />
+            <div class="song-info">
+            <span class="song-title">Nome da Música</span>
+            <span class="song-artist">Artista</span>
+            </div>
+            <span class="song-note" aria-hidden="true">✨</span>
+        </li>
+
+        <li class="song-item"
+            data-preview="URL_PREVIEW_30S"
+            data-cover="URL_DA_CAPA"
+            onclick="tocarMusica(this)">
+            <span class="song-num">05</span>
+            <img class="song-cover" src="URL_DA_CAPA" alt="" />
+            <div class="song-info">
+            <span class="song-title">Nome da Música</span>
+            <span class="song-artist">Artista</span>
+            </div>
+            <span class="song-note" aria-hidden="true">💛</span>
+        </li>
+
+        </ul>
+    </div>
+    </section>
+
+    <!-- ============================================================
+        SEÇÃO 5 — MENSAGEM FINAL
+    ============================================================ -->
+    <section id="mensagem-final">
+
+        <div class="stars-bg" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+        <span>✦</span><span>✧</span><span>✦</span>
+        </div>
+
+        <div class="final-content reveal">
+        <div class="final-icon" aria-hidden="true">🌙</div>
+
+        <!-- ✏️  EDITE a mensagem final -->
+        <h2 class="final-title">Para onde você vai,<br />eu torço com tudo.</h2>
+
+        <p class="final-text">
+            Que os seus 14 anos sejam o começo de uma fase incrível. Que você encontre amigos que te entendam, realize sonhos que ainda nem imagina, e nunca pare de acreditar em você mesma.
+        </p>
+        <p class="final-text">
+            O mundo é grande e você foi feita pra ele. 🌍
+        </p>
+
+        <!-- Botão que revela a surpresa final -->
+        <button class="btn-primary" id="btn-surpresa" onclick="mostrarSurpresa()">
+            Tem mais uma coisa… 🎁
+        </button>
+        </div>
+    </section>
+
+    <!-- ============================================================
+        SEÇÃO 6 — SURPRESA FINAL (oculta inicialmente)
+    ============================================================ -->
+    <section id="surpresa" class="hidden">
+
+        <div class="surpresa-content reveal">
+        <div class="surpresa-icon pulse" aria-hidden="true">🎀</div>
+
+        <!-- ✏️  EDITE a mensagem surpresa -->
+        <h2 class="surpresa-title">Uma mensagem só para você 💌</h2>
+
+        <p class="surpresa-text">
+            Se você chegou até aqui, saiba que cada parte desse site foi feita com muito amor, pensando em você, em cada detalhe que te faz ser quem você é.
+        </p>
+        <p class="surpresa-text">
+            Você merece o melhor — sempre. E eu estarei aqui, em todos os seus aniversários, te lembrando disso.
+        </p>
+        <p class="surpresa-text big">
+            Te amo muito, Yanne. 💜
+        </p>
+
+        <!--
+            📌 VÍDEO SURPRESA — descomente e cole o link correto:
+
+            Opção A — YouTube:
+            <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/SEU_ID_AQUI"
+                title="Vídeo especial"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+            </div>
+
+            Opção B — vídeo local (coloque o arquivo na mesma pasta):
+            <div class="video-wrapper">
+            <video controls>
+                <source src="video-surpresa.mp4" type="video/mp4" />
+            </video>
+            </div>
+        -->
+
+        <!-- Placeholder do vídeo (remova quando adicionar o vídeo real) -->
+        <div class="video-placeholder">
+            <div class="video-wrapper">
+            <video controls>
+                <source src="img/VID_20201026_155622575.mp4" type="video/mp4" />
+            </video>
+            </div>
+        </div>
+
+        <div class="surpresa-final-msg">
+            <p>Feliz aniversário, Yanne! 🎂✨🎉</p>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- ============================================================
+        RODAPÉ
+    ============================================================ -->
+    <footer>
+        <!-- ✏️  EDITE o texto do rodapé -->
+        <p>Feito com 💜 por Sua irmã mais velha &nbsp;·&nbsp; Para Yanne, no seu dia mais especial 🎂</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
